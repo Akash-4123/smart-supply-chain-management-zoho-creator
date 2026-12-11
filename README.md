@@ -127,6 +127,18 @@ To develop an integrated supply chain application that improves inventory visibi
 ---
 
 <div align="center">
+---
+
+## 📚 Project Documentation
+
+Explore the technical documentation of this application:
+
+| Documentation | Description |
+|---|---|
+| 🏗️ [Project Architecture](documentation/PROJECT_ARCHITECTURE.md) | Application structure and module architecture |
+| ⚙️ [Workflow Documentation](documentation/WORKFLOW_DOCUMENTATION.md) | Business workflow automation |
+| 💻 [Technical Implementation](documentation/TECHNICAL_IMPLEMENTATION.md) | Deluge implementation and business logic |
+| 🧪 [Testing & Validation](documentation/TESTING_AND_VALIDATION.md) | Functional testing scenarios |
 
 ### 👨‍💻 Developed by M Akash
 
