@@ -140,6 +140,12 @@ Explore the technical documentation of this application:
 | 💻 [Technical Implementation](documentation/TECHNICAL_IMPLEMENTATION.md) | Deluge implementation and business logic |
 | 🧪 [Testing & Validation](documentation/TESTING_AND_VALIDATION.md) | Functional testing scenarios |
 | 💻 [Deluge Code Examples](documentation/DELUGE_CODE_EXAMPLES.md) | Actual Deluge implementations and workflow logic |
+# 📸 Application Screenshots
+
+Visual documentation of the Smart Supply Chain Management System developed using Zoho Creator and Deluge.
+
+\<table> \<tr> \<td width="50%"> \<h3>1. Management Dashboard\</h3> \<img src="1_management_dashboard.png.png" width="100%"> \</td> \<td width="50%"> \<h3>2. Inventory Summary\</h3> \<img src="2_Inventory_summary.png.png" width="100%"> \</td> \</tr> \<tr> \<td width="50%"> \<h3>3. Products Management\</h3> \<img src="3_Products.png.png" width="100%"> \</td> \<td width="50%"> \<h3>4. Stock Details\</h3> \<img src="4_Stock-details.png.png" width="100%"> \</td> \</tr> \<tr> \<td width="50%"> \<h3>5. Warehouse Management\</h3> \<img src="5_Warehouse-details.png.png" width="100%"> \</td> \<td width="50%"> \<h3>6. Order Management\</h3> \<img src="6_all_orders.png.png" width="100%"> \</td> \</tr> \<tr> \<td width="50%"> \<h3>7. Returns Management\</h3> \<img src="7_return_product.png.png" width="100%"> \</td> \<td width="50%"> \<h3>8. Stock Movement History\</h3> \<img src="8_stock_movement_history.png.png" width="100%"> \</td> \</tr> \</table>
+
 
 
 
