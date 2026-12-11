@@ -146,6 +146,16 @@ Visual documentation of the Smart Supply Chain Management System developed using
 
 \<table> \<tr> \<td width="50%"> \<h3>1. Management Dashboard\</h3> \<img src="1_management_dashboard.png.png" width="100%"> \</td> \<td width="50%"> \<h3>2. Inventory Summary\</h3> \<img src="2_Inventory_summary.png.png" width="100%"> \</td> \</tr> \<tr> \<td width="50%"> \<h3>3. Products Management\</h3> \<img src="3_Products.png.png" width="100%"> \</td> \<td width="50%"> \<h3>4. Stock Details\</h3> \<img src="4_Stock-details.png.png" width="100%"> \</td> \</tr> \<tr> \<td width="50%"> \<h3>5. Warehouse Management\</h3> \<img src="5_Warehouse-details.png.png" width="100%"> \</td> \<td width="50%"> \<h3>6. Order Management\</h3> \<img src="6_all_orders.png.png" width="100%"> \</td> \</tr> \<tr> \<td width="50%"> \<h3>7. Returns Management\</h3> \<img src="7_return_product.png.png" width="100%"> \</td> \<td width="50%"> \<h3>8. Stock Movement History\</h3> \<img src="8_stock_movement_history.png.png" width="100%"> \</td> \</tr> \</table>
 
+---
+
+## 📸 Application Screenshots
+
+Explore the complete visual documentation of the application, including dashboards, inventory, warehouse management, order processing and returns.
+
+👉 [View Application Screenshots](Screenshots/README.md)
+
+---
+
 
 
 
