@@ -139,6 +139,9 @@ Explore the technical documentation of this application:
 | ⚙️ [Workflow Documentation](documentation/WORKFLOW_DOCUMENTATION.md) | Business workflow automation |
 | 💻 [Technical Implementation](documentation/TECHNICAL_IMPLEMENTATION.md) | Deluge implementation and business logic |
 | 🧪 [Testing & Validation](documentation/TESTING_AND_VALIDATION.md) | Functional testing scenarios |
+| 💻 [Deluge Code Examples](documentation/DELUGE_CODE_EXAMPLES.md) | Actual Deluge implementations and workflow logic |
+
+
 
 ### 👨‍💻 Developed by M Akash
 
